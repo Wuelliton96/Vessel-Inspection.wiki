@@ -1,98 +1,99 @@
-### 4. Proximos Passos
+## 4. Próximos Passos e Cronograma de Execução
 
-Segue a secao revisada, considerando que o projeto esta concluido e falta apenas a apresentacao.
+Para garantir a entrega do projeto SGVN dentro do prazo estipulado, o desenvolvimento foi dividido em fases, com foco em entregas contínuas.
 
----
+### Fases do Projeto
 
-#### Cronograma Portfolio I (Concluido)
+**Fundação e Estruturação (Agosto):** Foco em finalizar o design, estruturar o ambiente de desenvolvimento e criar a base de dados e as rotas essenciais da API.
 
-- **Semanas 1-2:** Analise de requisitos e documentacao tecnica
-- **Semanas 3-4:** Setup do ambiente e arquitetura base
-- **Semanas 5-6:** Implementacao do MVP (autenticacao + CRUD de embarcacoes/vistorias)
-- **Semanas 7-8:** Sistema de upload de fotos e checklist
-- **Semanas 9-10:** Testes, documentacao e deploy inicial
+**Desenvolvimento do Core Funcional (Setembro):** Implementação das funcionalidades centrais para os usuários, como autenticação, gerenciamento de vistorias e a lógica de negócio principal no backend.
 
-#### Cronograma Portfolio II (Concluido — resta apenas a apresentacao)
+**Funcionalidades de Campo e Geração de Laudos (Outubro):** Desenvolvimento da interface do vistoriador para coleta de dados em campo e implementação do serviço de geração automática de laudos em PDF.
 
-- **Semanas 11-12:** Sistema de geracao de laudos em PDF
-- **Semanas 13-14:** Dashboard e metricas (New Relic + Sonar)
-- **Semanas 15-16:** Gestao de pagamentos e auditoria
-- **Semanas 17-18:** Testes de integracao e monitoramento
-- **Semanas 19-20:** Documentacao final e preparacao para apresentacao
+**Finalização, Testes e Refinamento (Novembro):** Construção do dashboard administrativo, realização de testes integrados, correções de bugs e preparação da documentação final do projeto.
+
+**Entrega e Apresentação (Início de Dezembro):** Consolidação do projeto, revisão final e preparação para a entrega e apresentação.
 
 ---
 
-### Definicao de Marcos
+### Cronograma Detalhado (Agosto - Dezembro 2025)
 
-#### Marco 1 — MVP Funcional (Concluido)
+#### Mês: Agosto
 
-- Sistema de autenticacao operacional (CPF + JWT)
-- CRUD completo de embarcacoes, clientes e seguradoras
-- Interface responsiva basica
-- Integracao com banco de dados PostgreSQL
+**Semanas 1 e 2:**
+- Atividades: Design e Arquitetura - Finalizar o protótipo de todas as telas no Figma.
+- Entregáveis: Protótipo navegável completo.
 
-#### Marco 2 — Sistema de Vistorias (Concluido)
+**Semanas 3 e 4:**
+- Atividades: Estruturação do Backend e BD - Configurar o ambiente Node.js, estruturar o banco de dados PostgreSQL e iniciar a API RESTful com Sequelize.
+- Entregáveis: Repositório no GitHub criado, schema do banco de dados implementado e rotas iniciais da API definidas.
 
-- Workflow completo de vistorias (5 status)
-- Upload de fotos com checklist obrigatorio
-- Dashboard de vistoriador
-- Deploy automatizado (CI/CD)
+#### Mês: Setembro
 
-#### Marco 3 — Laudos e Qualidade (Concluido)
+**Semanas 1 e 2:**
+- Atividades: Módulo de Autenticação e Usuários - Implementar as funcionalidades de login, controle de acesso (RBAC) e gerenciamento de vistoriadores (CRUD). Usar JWT e bcryptjs para segurança.
+- Entregáveis: Telas de login e gestão de vistoriadores funcionais. Endpoints da API protegidos.
 
-- Formulario de laudo com 100+ campos
-- Geracao automatica de PDF com templates
-- Cobertura de testes (75% backend)
-- Monitoramento em producao (New Relic)
-- Analise estatica (SonarCloud)
+**Semanas 3 e 4:**
+- Atividades: Gerenciamento de Vistorias (Admin) - Desenvolver as funcionalidades para o Administrador criar, designar, editar e visualizar o status das vistorias.
+- Entregáveis: Interface Administrador para gerenciar o ciclo de vida das vistorias.
 
-#### Marco 4 — Entrega Final (Pendente: apresentacao)
+#### Mês: Outubro
 
-- Todas as funcionalidades testadas e em producao
-- Codigo documentado e versionado
-- Wiki completa
-- **Apresentacao e demonstracao: pendente**
+**Semanas 1 e 2:**
+- Atividades: Execução da Vistoria (Vistoriador) - Desenvolver a interface responsiva para o Vistoriador preencher o formulário/checklist, fazer upload de fotos e salvar rascunhos.
+- Entregáveis: Módulo de execução de vistoria funcional em dispositivos móveis.
+
+**Semanas 3 e 4:**
+- Atividades: Geração de Laudos em PDF - Implementar o serviço no backend para gerar o laudo em PDF automaticamente ao concluir a vistoria.
+- Entregáveis: Geração de laudos em PDF com dados reais da vistoria.
+
+#### Mês: Novembro
+
+**Semanas 1 e 2:**
+- Atividades: Dashboard e Pesquisa - Construir o painel administrativo com gráficos e métricas e implementar as funcionalidades de pesquisa e histórico.
+- Entregáveis: Dashboard funcional e sistema de busca implementado.
+
+**Semanas 3 e 4:**
+- Atividades: Testes e Refinamento - Realizar testes completos dos fluxos de trabalho (do início ao fim). Corrigir bugs, refinar a interface (UX/UI) e validar todos os requisitos.
+- Entregáveis: Relatório de testes, lista de bugs corrigidos e aplicação estável.
+
+#### Mês: Dezembro
+
+**Semana 1:**
+- Atividades: Documentação e Preparação para Entrega - Finalizar a documentação do projeto, preparar os materiais de apresentação e realizar o deploy da aplicação.
+- Entregáveis: Documento do projeto finalizado e apresentação pronta.
 
 ---
 
-### Status Atual
+### Status de Implementação
 
-| Item | Status |
+| Fase | Status |
 |------|--------|
-| Backend em producao | Concluido |
-| Frontend em producao | Concluido |
-| CI/CD (GitHub Actions) | Concluido |
-| Testes automatizados | Concluido |
-| SonarCloud integrado | Concluido |
-| New Relic APM | Concluido |
-| Documentacao (Wiki) | Concluido |
-| Apresentacao | **Pendente** |
+| Design e Arquitetura | ✅ Concluído |
+| Estruturação Backend e BD | ✅ Concluído |
+| Autenticação e Usuários | ✅ Concluído |
+| Gerenciamento de Vistorias | ✅ Concluído |
+| Execução da Vistoria | ✅ Concluído |
+| Geração de Laudos PDF | ✅ Concluído |
+| Dashboard e Pesquisa | ✅ Concluído |
+| Testes e Refinamento | ✅ Concluído |
+| Deploy | ✅ Concluído |
+| Documentação | ✅ Concluído |
+| **Apresentação** | ⏳ Pendente |
 
 ---
 
-### Melhorias Futuras (Pos-TCC)
+### Critérios de Avaliação
 
-- [ ] Assinatura digital integrada
-- [ ] App mobile nativo
-- [ ] Notificacoes push
-- [ ] Relatorios gerenciais avancados
-- [ ] Integracao com APIs de seguradoras
-- [ ] Suporte a multiplos idiomas (i18n)
-- [ ] Modo offline para vistoriadores
-
----
-
-### Criterios de Avaliacao - Status
-
-| Criterio | Status | Observacao |
+| Critério | Status | Observação |
 |----------|--------|------------|
-| Projeto em producao | Concluido | AWS + Render |
-| Deploy automatico | Concluido | GitHub Actions |
-| Cobertura de testes | Concluido | 75% backend, 25% frontend |
-| Analise de codigo | Concluido | SonarCloud |
-| Monitoramento | Concluido | New Relic APM |
+| Projeto em produção | ✅ Concluído | AWS + Render |
+| Deploy automático | ✅ Concluído | GitHub Actions |
+| Cobertura de testes | ✅ Concluído | 75% backend, 25% frontend |
+| Análise de código | ✅ Concluído | SonarCloud |
+| Monitoramento | ✅ Concluído | New Relic APM |
 
 ---
 
-**Sistema pronto para apresentacao!**
-
+**Sistema pronto para apresentação!**
